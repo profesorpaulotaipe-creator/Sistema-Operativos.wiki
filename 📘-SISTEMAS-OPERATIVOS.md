@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h1 data-start="199" data-end="223">📘 SISTEMAS OPERATIVOS</h1>
+
 <p data-start="225" data-end="252">La asignatura se enfoca en:</p>
 <ul data-start="254" data-end="402">
 <li data-start="254" data-end="292">
