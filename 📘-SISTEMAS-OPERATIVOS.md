@@ -1,7 +1,6 @@
 <html>
 <body>
-
-<p data-start="225" data-end="252">La asignatura se enfoca en:</p>
+<!--StartFragment--><p data-start="225" data-end="252">La asignatura se enfoca en:</p>
 <ul data-start="254" data-end="402">
 <li data-start="254" data-end="292">
 <p data-start="256" data-end="292">Direccionamiento TCP/IP y subnetting</p>
@@ -46,16 +45,6 @@ Red | Internet
 Enlace | Acceso
 Física | Acceso
 
-</div></div>
-<hr data-start="5793" data-end="5796">
-<h1 data-start="5798" data-end="5823">🎯 Conclusión Académica</h1>
-<p data-start="5825" data-end="5871">Al finalizar la asignatura el estudiante debe:</p>
-<p data-start="5873" data-end="6105">✔ Calcular subnetting FLSM y VLSM<br data-start="5906" data-end="5909">
-✔ Implementar dominio en Windows Server<br data-start="5948" data-end="5951">
-✔ Aplicar GPO<br data-start="5964" data-end="5967">
-✔ Configurar DHCP, DNS e IIS<br data-start="5995" data-end="5998">
-✔ Administrar Linux por CLI<br data-start="6025" data-end="6028">
-✔ Gestionar permisos y usuarios<br data-start="6059" data-end="6062">
-✔ Implementar hardening en ambos sistemas</p><!--EndFragment-->
+</div></div><!--EndFragment-->
 </body>
 </html>
