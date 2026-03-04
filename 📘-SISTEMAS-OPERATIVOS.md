@@ -1,9 +1,3 @@
-Perfecto 👍 Te prepararé la asignatura **Sistemas Operativos** de forma completa, técnica y estructurada, integrando redes, Windows Server y Linux Server con profundidad conceptual y práctica.
-
----
-
-# 📘 SISTEMAS OPERATIVOS
-
 La asignatura se enfoca en:
 
 * Direccionamiento TCP/IP y subnetting
